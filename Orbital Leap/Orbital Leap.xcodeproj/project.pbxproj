@@ -1,0 +1,590 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		F019AFB22FCC7F8D003FD01A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F019AF902FCC7F8B003FD01A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F019AF972FCC7F8B003FD01A;
+			remoteInfo = "Orbital Leap";
+		};
+		F019AFBC2FCC7F8D003FD01A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F019AF902FCC7F8B003FD01A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F019AF972FCC7F8B003FD01A;
+			remoteInfo = "Orbital Leap";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F019AF982FCC7F8B003FD01A /* Orbital Leap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Orbital Leap.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F019AFB12FCC7F8D003FD01A /* Orbital LeapTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Orbital LeapTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F019AFBB2FCC7F8D003FD01A /* Orbital LeapUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Orbital LeapUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F019AFC32FCC7F8D003FD01A /* Exceptions for "Orbital Leap" folder in "Orbital Leap" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F019AF972FCC7F8B003FD01A /* Orbital Leap */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F019AF9A2FCC7F8B003FD01A /* Orbital Leap */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F019AFC32FCC7F8D003FD01A /* Exceptions for "Orbital Leap" folder in "Orbital Leap" target */,
+			);
+			path = "Orbital Leap";
+			sourceTree = "<group>";
+		};
+		F019AFB42FCC7F8D003FD01A /* Orbital LeapTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Orbital LeapTests";
+			sourceTree = "<group>";
+		};
+		F019AFBE2FCC7F8D003FD01A /* Orbital LeapUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Orbital LeapUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F019AF952FCC7F8B003FD01A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F019AFAE2FCC7F8D003FD01A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F019AFB82FCC7F8D003FD01A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F019AF8F2FCC7F8B003FD01A = {
+			isa = PBXGroup;
+			children = (
+				F019AF9A2FCC7F8B003FD01A /* Orbital Leap */,
+				F019AFB42FCC7F8D003FD01A /* Orbital LeapTests */,
+				F019AFBE2FCC7F8D003FD01A /* Orbital LeapUITests */,
+				F019AF992FCC7F8B003FD01A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F019AF992FCC7F8B003FD01A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F019AF982FCC7F8B003FD01A /* Orbital Leap.app */,
+				F019AFB12FCC7F8D003FD01A /* Orbital LeapTests.xctest */,
+				F019AFBB2FCC7F8D003FD01A /* Orbital LeapUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F019AF972FCC7F8B003FD01A /* Orbital Leap */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F019AFC42FCC7F8D003FD01A /* Build configuration list for PBXNativeTarget "Orbital Leap" */;
+			buildPhases = (
+				F019AF942FCC7F8B003FD01A /* Sources */,
+				F019AF952FCC7F8B003FD01A /* Frameworks */,
+				F019AF962FCC7F8B003FD01A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F019AF9A2FCC7F8B003FD01A /* Orbital Leap */,
+			);
+			name = "Orbital Leap";
+			packageProductDependencies = (
+			);
+			productName = "Orbital Leap";
+			productReference = F019AF982FCC7F8B003FD01A /* Orbital Leap.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F019AFB02FCC7F8D003FD01A /* Orbital LeapTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F019AFC92FCC7F8D003FD01A /* Build configuration list for PBXNativeTarget "Orbital LeapTests" */;
+			buildPhases = (
+				F019AFAD2FCC7F8D003FD01A /* Sources */,
+				F019AFAE2FCC7F8D003FD01A /* Frameworks */,
+				F019AFAF2FCC7F8D003FD01A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F019AFB32FCC7F8D003FD01A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F019AFB42FCC7F8D003FD01A /* Orbital LeapTests */,
+			);
+			name = "Orbital LeapTests";
+			packageProductDependencies = (
+			);
+			productName = "Orbital LeapTests";
+			productReference = F019AFB12FCC7F8D003FD01A /* Orbital LeapTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F019AFBA2FCC7F8D003FD01A /* Orbital LeapUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F019AFCC2FCC7F8D003FD01A /* Build configuration list for PBXNativeTarget "Orbital LeapUITests" */;
+			buildPhases = (
+				F019AFB72FCC7F8D003FD01A /* Sources */,
+				F019AFB82FCC7F8D003FD01A /* Frameworks */,
+				F019AFB92FCC7F8D003FD01A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F019AFBD2FCC7F8D003FD01A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F019AFBE2FCC7F8D003FD01A /* Orbital LeapUITests */,
+			);
+			name = "Orbital LeapUITests";
+			packageProductDependencies = (
+			);
+			productName = "Orbital LeapUITests";
+			productReference = F019AFBB2FCC7F8D003FD01A /* Orbital LeapUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F019AF902FCC7F8B003FD01A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2640;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					F019AF972FCC7F8B003FD01A = {
+						CreatedOnToolsVersion = 26.4.1;
+					};
+					F019AFB02FCC7F8D003FD01A = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = F019AF972FCC7F8B003FD01A;
+					};
+					F019AFBA2FCC7F8D003FD01A = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = F019AF972FCC7F8B003FD01A;
+					};
+				};
+			};
+			buildConfigurationList = F019AF932FCC7F8B003FD01A /* Build configuration list for PBXProject "Orbital Leap" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F019AF8F2FCC7F8B003FD01A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F019AF992FCC7F8B003FD01A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F019AF972FCC7F8B003FD01A /* Orbital Leap */,
+				F019AFB02FCC7F8D003FD01A /* Orbital LeapTests */,
+				F019AFBA2FCC7F8D003FD01A /* Orbital LeapUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F019AF962FCC7F8B003FD01A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F019AFAF2FCC7F8D003FD01A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F019AFB92FCC7F8D003FD01A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F019AF942FCC7F8B003FD01A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F019AFAD2FCC7F8D003FD01A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F019AFB72FCC7F8D003FD01A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F019AFB32FCC7F8D003FD01A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F019AF972FCC7F8B003FD01A /* Orbital Leap */;
+			targetProxy = F019AFB22FCC7F8D003FD01A /* PBXContainerItemProxy */;
+		};
+		F019AFBD2FCC7F8D003FD01A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F019AF972FCC7F8B003FD01A /* Orbital Leap */;
+			targetProxy = F019AFBC2FCC7F8D003FD01A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F019AFC52FCC7F8D003FD01A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RTA7RGKD3B;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Orbital Leap/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Orbital-Leap";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F019AFC62FCC7F8D003FD01A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RTA7RGKD3B;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Orbital Leap/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Orbital-Leap";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F019AFC72FCC7F8D003FD01A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F019AFC82FCC7F8D003FD01A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F019AFCA2FCC7F8D003FD01A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Orbital-LeapTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Orbital Leap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Orbital Leap";
+			};
+			name = Debug;
+		};
+		F019AFCB2FCC7F8D003FD01A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Orbital-LeapTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Orbital Leap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Orbital Leap";
+			};
+			name = Release;
+		};
+		F019AFCD2FCC7F8D003FD01A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Orbital-LeapUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Orbital Leap";
+			};
+			name = Debug;
+		};
+		F019AFCE2FCC7F8D003FD01A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "teste.Orbital-LeapUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Orbital Leap";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F019AF932FCC7F8B003FD01A /* Build configuration list for PBXProject "Orbital Leap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F019AFC72FCC7F8D003FD01A /* Debug */,
+				F019AFC82FCC7F8D003FD01A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F019AFC42FCC7F8D003FD01A /* Build configuration list for PBXNativeTarget "Orbital Leap" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F019AFC52FCC7F8D003FD01A /* Debug */,
+				F019AFC62FCC7F8D003FD01A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F019AFC92FCC7F8D003FD01A /* Build configuration list for PBXNativeTarget "Orbital LeapTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F019AFCA2FCC7F8D003FD01A /* Debug */,
+				F019AFCB2FCC7F8D003FD01A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F019AFCC2FCC7F8D003FD01A /* Build configuration list for PBXNativeTarget "Orbital LeapUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F019AFCD2FCC7F8D003FD01A /* Debug */,
+				F019AFCE2FCC7F8D003FD01A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F019AF902FCC7F8B003FD01A /* Project object */;
+}
